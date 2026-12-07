@@ -35,6 +35,10 @@ I work at the layer where models meet real systems: data contracts, tool interfa
 
 ### 🛰️ Currently building
 
+**OctoTEK**: a desktop workspace for running AI coding agents side by side.
+- Runs Claude Code, Codex, Cursor CLI and other agents in parallel, each task in its own git worktree, terminal and browser tab, with a diff viewer for reviewing AI changes before they ship
+- **Colleagues**: AI teammates with their own name, memory and automations that take jobs from Slack, GitHub, Linear or a schedule and report back
+
 **OctoCRM**: a multi-tenant, agentic outbound platform
 - Multi-agent pipelines for ICP-driven prospecting, contact enrichment, and sequencing, where each tenant brings its own ICP
 - **SDR Lab**: an evaluation harness that benchmarks agents head-to-head against the existing stack before anything ships
